@@ -3,7 +3,7 @@ module github.com/aws-controllers-k8s/opensearchserverless-controller
 go 1.26.0
 
 require (
-	github.com/aws-controllers-k8s/runtime v0.68.0
+	github.com/aws-controllers-k8s/runtime v0.69.0
 	github.com/aws/aws-sdk-go-v2 v1.47.7
 	github.com/aws/aws-sdk-go-v2/service/opensearchserverless v1.41.4
 	github.com/aws/smithy-go v1.28.8
